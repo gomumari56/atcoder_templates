@@ -1,7 +1,11 @@
+//reference: https://github.com/gomumari56/atcoder_templates
 #include<bits/stdc++.h>
 #define ll long long
 using namespace std;
 int main(){
+    cin.tie(nullptr);
+    ios_base::sync_with_stdio(false);
+    
     ll N;
     cin >> N;
 

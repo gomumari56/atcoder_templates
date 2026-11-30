@@ -35,10 +35,10 @@ int main(){
         ll X=Q.top().second;
         Q.pop();
 
-        if(vi.at(X)==true){ //すでに調査済みであればcontinue
+        if(vi[X]){ //すでに調査済みであればcontinue
             continue;
         }
-        vi.at(X)=true;
+        vi[X]=true;
 
         if(X==g){ //目的地までの最短距離が確定すれば終了
             break;
@@ -46,7 +46,7 @@ int main(){
 
         for(auto k:G[X]){
             dist[k.second]=min(dist[k.second],dist[X]+k.first);
-            if(vi.at(k.second)==false){
+            if(!vi[k.second]){
                 Q.push({dist[k.second],k.second});
             }
         }
