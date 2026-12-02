@@ -1,6 +1,6 @@
+//reference: https://github.com/gomumari56/atcoder_templates
 #include<bits/stdc++.h>
 #define ll long long
-#define MOD 998244353
 using namespace std;
 ll K;
 bool ch(string S); //Sが回文ならtrue

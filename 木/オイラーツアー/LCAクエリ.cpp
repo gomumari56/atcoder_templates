@@ -1,6 +1,6 @@
 //reference: https://github.com/gomumari56/atcoder_templates
 
-//参考: https://info.atcoder.jp/entry/algorithm_lectures/euler_tour_technique
+//考え方の参考: https://info.atcoder.jp/entry/algorithm_lectures/euler_tour_technique
 
 #include<bits/stdc++.h>
 #include<atcoder/all>

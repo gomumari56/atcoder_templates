@@ -8,7 +8,7 @@ int main(){
     
     ll N,M; //N頂点,M辺のグラフ
     cin >> N >> M;
-    ll s=1,g=-1; //sからgへの最短距離を求める
+    ll s=0,g=-1; //sからgへの最短距離を求める
     vector<vector<pair<ll,ll>>> G(N); //グラフの情報
     //行き先は、{cost,vertex}の形式
 

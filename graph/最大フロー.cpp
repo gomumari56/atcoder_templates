@@ -1,5 +1,5 @@
 //reference: https://github.com/gomumari56/atcoder_templates
-//参考: https://www.momoyama-usagi.com/entry/math-risan15#gsc.tab=0
+//考え方の参考: https://www.momoyama-usagi.com/entry/math-risan15#gsc.tab=0
 #include<bits/stdc++.h>
 #include<atcoder/all>
 #define ll long long
